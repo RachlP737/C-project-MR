@@ -1,0 +1,16 @@
+﻿using BlApi;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace BlImplementation
+{
+    internal class OrderImplementation : IOrder
+    //internal class OrderImplementation : BlApi.IOrder
+    {
+        private DalApi.IDal _dal = DalApi.Factory.Get;
+    }
+}
+

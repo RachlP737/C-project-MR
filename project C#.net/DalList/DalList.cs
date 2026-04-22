@@ -14,7 +14,7 @@ namespace Dal
 
         public ISale Sale => new SaleImplementation(); 
         public IProduct Product => new ProductImplementation(); 
-        public ICustomer Custemer => new CustemerImplementation();
+        public ICustemer Custemer => new CustemerImplementation();
 
         private DalList() { }
 

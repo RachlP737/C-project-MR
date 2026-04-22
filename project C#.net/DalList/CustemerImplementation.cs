@@ -5,28 +5,28 @@ using Tools;
 
 namespace Dal
 {
-    internal class CustemerImplementation : ICustomer
+    internal class CustemerImplementation : ICustemer
     {
 
 
         public int Create(Custemer item)
         {
-            var custemerToRemove = DataSource.Customers.FirstOrDefault(c => item.CustemerId == c.CustemerId);
+            var custemerToRemove = DataSource.Custemers.FirstOrDefault(c => item.CustemerId == c.CustemerId);
             if (custemerToRemove != null) 
             {
-                LogManager.WriteToLog("create customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+                LogManager.WriteToLog("create Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
                 throw new DalAlreadyExistsException("An object of type Custemer with such an ID already exists.");
             }
-            //foreach (var customer in DataSource.Customers)
+            //foreach (var Custemer in DataSource.Custemers)
             //{
-            //    if (item.CustemerId == customer?.CustemerId)
+            //    if (item.CustemerId == Custemer?.CustemerId)
             //    {
             //        throw new DalAlreadyExistsException("An object of type Custemer with such an ID already exists.");
             //    }
             //}
 
-            DataSource.Customers.Add(item);
-            LogManager.WriteToLog("create customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+            DataSource.Custemers.Add(item);
+            LogManager.WriteToLog("create Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
             return item.CustemerId;
         }
 
@@ -38,16 +38,16 @@ namespace Dal
         }
         public Custemer? Read(Func<Custemer, bool> filter)
         {
-            if (DataSource.Customers == null) return null;
-            LogManager.WriteToLog("Read customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+            if (DataSource.Custemers == null) return null;
+            LogManager.WriteToLog("Read Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
 
-            return DataSource.Customers.FirstOrDefault(filter);
+            return DataSource.Custemers.FirstOrDefault(filter);
         }
         public Custemer? Read(int id)
         {
-            LogManager.WriteToLog("Read customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+            LogManager.WriteToLog("Read Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
 
-            return DataSource.Customers.FirstOrDefault(c => c != null && c.CustemerId == id);
+            return DataSource.Custemers.FirstOrDefault(c => c != null && c.CustemerId == id);
             //throw new DalDoesNotExistException("An object of type Custemer with such an ID does not exist.");
         }
 
@@ -60,27 +60,27 @@ namespace Dal
         {
            if (filter == null)
             {
-                LogManager.WriteToLog("ReadAll customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
-                return DataSource.Customers.Select(c => c).ToList();
+                LogManager.WriteToLog("ReadAll Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+                return DataSource.Custemers.Select(c => c).ToList();
             }
-            LogManager.WriteToLog("ReadAll customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
-            return DataSource.Customers.Where(c => c != null && filter(c)).ToList();
+            LogManager.WriteToLog("ReadAll Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+            return DataSource.Custemers.Where(c => c != null && filter(c)).ToList();
         }
 
 
         public void Update(Custemer item)
         {
-           // Custemer existingCustomer = null;
-            var existingCustomer = DataSource.Customers.FirstOrDefault(c => item.CustemerId == c.CustemerId);
+           // Custemer existingCustemer = null;
+            var existingCustemer = DataSource.Custemers.FirstOrDefault(c => item.CustemerId == c.CustemerId);
 
-            if (existingCustomer != null)
+            if (existingCustemer != null)
             {
-                DataSource.Customers.Remove(existingCustomer);
-                DataSource.Customers.Add(item);
+                DataSource.Custemers.Remove(existingCustemer);
+                DataSource.Custemers.Add(item);
             }
             else
             {
-                LogManager.WriteToLog("Update customer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
+                LogManager.WriteToLog("Update Custemer", MethodBase.GetCurrentMethod().DeclaringType.FullName, MethodBase.GetCurrentMethod().Name);
                 throw new DalDoesNotExistException("An object of type Custemer with such an ID does not exist.");
             }
         }

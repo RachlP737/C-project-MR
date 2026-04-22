@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
+
 namespace Tools
 {
     public static class LogManager
@@ -59,26 +60,6 @@ namespace Tools
             }
         }
 
-        //כתיבה לקובץ
-        //public static void WriteStart(string projectName,string methodName, string message = null)
-        //{
-        //    if (LogDirPath + "/" + month.ToString() != DirPath() || DirPath() + "/" + day.ToString() + ".txt" != FilePath())
-        //        CreateLogFile();
-        //        WriteToLog($"{DateTime.Now}\tStart\t{projectName}\t{methodName}\t{message}");
-        //}
-        //public static void WriteStart(string projectName, string methodName, string message = null)
-        //{
-        //    if (LogDirPath + "/" + month.ToString() != DirPath() || DirPath() + "/" + day.ToString() + ".txt" != FilePath())
-        //    {
-        //        CreateLogFile();
-        //    }
-        //    WriteToLog($"{DateTime.Now}\tStart\t{projectName}\t{methodName}\t{message}");
-        //}
-
-        //public static void WriteEnd(string methodName, string message = null)
-        //{
-        //    WriteToLog($"{DateTime.Now}\tEnd {methodName}\t{message}");
-        //}
         //פונקציה שמוחקת את ה2 החודשים האחרונים ובודקת האם קיימים
         public static void DeleteOldFolder()
         {
@@ -117,8 +98,6 @@ namespace Tools
                         }
                     }
                 }
-
-
             }
         }
     }

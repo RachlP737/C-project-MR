@@ -254,18 +254,18 @@ internal class Program
     /// <returns></returns>
     private static Custemer AskCustemer(int identity)
     {
-        int CustomerId;
-        string CustomerAddress;
-        string CustomerPhone;
-        string? CustomerName = null;
-            CustomerId = identity;
-        Console.WriteLine("Enter customer name");
-        CustomerName = Console.ReadLine();
-        Console.WriteLine("Enter customer address");
-        CustomerAddress = Console.ReadLine();
-        Console.WriteLine("Enter customer phone");
-        CustomerPhone = Console.ReadLine();
-        return new Custemer(CustomerId, CustomerName, CustomerAddress, CustomerPhone);
+        int CustemerId;
+        string CustemerAddress;
+        string CustemerPhone;
+        string? CustemerName = null;
+            CustemerId = identity;
+        Console.WriteLine("Enter Custemer name");
+        CustemerName = Console.ReadLine();
+        Console.WriteLine("Enter Custemer address");
+        CustemerAddress = Console.ReadLine();
+        Console.WriteLine("Enter Custemer phone");
+        CustemerPhone = Console.ReadLine();
+        return new Custemer(CustemerId, CustemerName, CustemerAddress, CustemerPhone);
     }
 
     /// <summary>

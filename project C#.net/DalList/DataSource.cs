@@ -6,7 +6,7 @@ namespace Dal
     {
         internal static List<Product?> Products = new List<Product?>(50);
 
-        internal static List<Custemer?> Customers = new List<Custemer?>(100);
+        internal static List<Custemer?> Custemers = new List<Custemer?>(100);
 
         internal static List<Sale?> Sales = new List<Sale?>(20);
 

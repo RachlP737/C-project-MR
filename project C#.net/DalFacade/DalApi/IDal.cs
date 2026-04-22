@@ -10,7 +10,7 @@ namespace DalApi
     {
         IProduct Product { get; }
         ISale Sale { get; }
-        ICustomer Custemer { get; }
+        ICustemer Custemer { get; }
 
     }
 }

@@ -4,7 +4,7 @@ using System.Xml.Serialization;
 
 namespace Dal
 {
-    internal class CustemerImplementation : ICustomer
+    internal class CustemerImplementation : ICustemer
     {
         string path = @"..\xml\custemers.xml";
 

@@ -6,17 +6,17 @@ using System.Threading.Tasks;
 
 namespace BO
 {
-    public class Client
+    public class Custemer
     {
-        public int ClientId;
-        public string ClientName;
+        public int CustemerId;
+        public string CustemerName;
         public string? Adress;
         public string? phone;
 
-        public Client(int ClientId, string ClientName, string? Adress, string? phone)
+        public Custemer(int CustemerId, string CustemerName, string? Adress, string? phone)
         {
-            this.ClientId = ClientId;
-            this.ClientName = ClientName;
+            this.CustemerId = CustemerId;
+            this.CustemerName = CustemerName;
             this.Adress = Adress;
             this.phone = phone;
         }

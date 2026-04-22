@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "o65oW77su5g=",
+  "dgSpecHash": "7bS3rLGK0lA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalXml\\DalXml.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalXml\\DalXml.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\p9743\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\p9743\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\p9743\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
   "logs": []
 }

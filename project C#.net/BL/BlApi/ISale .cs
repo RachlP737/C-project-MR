@@ -6,7 +6,15 @@ using System.Threading.Tasks;
 
 namespace BlApi
 {
-    internal interface ISale
+    public interface ISale
     {
+        int Create (BO.Sale item);
+        BO.Sale? Read (int id);
+        BO.Sale? Read(Func<BO.Sale, bool>? filter = null );
+        List<BO.Sale?> ReadAll (Func<BO.Sale,bool>?filter=null);
+        void Update (BO.Sale item);
+        void Delete (int id);
+        bool IsExist(int id);
     }
 }
+

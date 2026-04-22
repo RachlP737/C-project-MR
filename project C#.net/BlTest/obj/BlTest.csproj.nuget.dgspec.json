@@ -1,104 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BlTest\\BlTest.csproj": {}
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BlTest\\BlTest.csproj": {}
   },
   "projects": {
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BlTest\\BlTest.csproj": {
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BlTest\\BlTest.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BlTest\\BlTest.csproj",
+        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BlTest\\BlTest.csproj",
         "projectName": "BlTest",
-        "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BlTest\\BlTest.csproj",
+        "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BlTest\\BlTest.csproj",
         "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BlTest\\obj\\",
-        "projectStyle": "PackageReference",
-        "fallbackFolders": [
-          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-        ],
-        "configFilePaths": [
-          "C:\\Users\\p9743\\AppData\\Roaming\\NuGet\\NuGet.Config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
-        ],
-        "originalTargetFrameworks": [
-          "net7.0"
-        ],
-        "sources": {
-          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "https://api.nuget.org/v3/index.json": {}
-        },
-        "frameworks": {
-          "net7.0": {
-            "targetAlias": "net7.0",
-            "projectReferences": {
-              "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\BL.csproj": {
-                "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\BL.csproj"
-              }
-            }
-          }
-        },
-        "warningProperties": {
-          "warnAsError": [
-            "NU1605"
-          ]
-        },
-        "restoreAuditProperties": {
-          "enableAudit": "true",
-          "auditLevel": "low",
-          "auditMode": "direct"
-        },
-        "SdkAnalysisLevel": "9.0.200"
-      },
-      "frameworks": {
-        "net7.0": {
-          "targetAlias": "net7.0",
-          "imports": [
-            "net461",
-            "net462",
-            "net47",
-            "net471",
-            "net472",
-            "net48",
-            "net481"
-          ],
-          "assetTargetFallback": true,
-          "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[7.0.20, 7.0.20]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Host.win-x64",
-              "version": "[7.0.20, 7.0.20]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[7.0.20, 7.0.20]"
-            },
-            {
-              "name": "Microsoft.WindowsDesktop.App.Ref",
-              "version": "[7.0.20, 7.0.20]"
-            }
-          ],
-          "frameworkReferences": {
-            "Microsoft.NETCore.App": {
-              "privateAssets": "all"
-            }
-          },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\RuntimeIdentifierGraph.json"
-        }
-      }
-    },
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\BL.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\BL.csproj",
-        "projectName": "BL",
-        "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\BL.csproj",
-        "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\BL\\obj\\",
+        "outputPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BlTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -119,11 +32,98 @@
           "net6.0": {
             "targetAlias": "net6.0",
             "projectReferences": {
-              "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj": {
-                "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj"
+              "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\BL.csproj": {
+                "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\BL.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.200"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\BL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\BL.csproj",
+        "projectName": "BL",
+        "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\BL.csproj",
+        "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\BL\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\p9743\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {
+              "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj": {
+                "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj"
               },
-              "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\DalList.csproj": {
-                "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\DalList.csproj"
+              "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\DalList.csproj": {
+                "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\DalList.csproj"
               }
             }
           }
@@ -177,14 +177,14 @@
         }
       }
     },
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj": {
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj",
+        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj",
         "projectName": "DalFacade",
-        "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj",
+        "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj",
         "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\obj\\",
+        "outputPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -256,14 +256,14 @@
         }
       }
     },
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\DalList.csproj": {
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\DalList.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\DalList.csproj",
+        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\DalList.csproj",
         "projectName": "DalList",
-        "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\DalList.csproj",
+        "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\DalList.csproj",
         "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalList\\obj\\",
+        "outputPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalList\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -284,11 +284,11 @@
           "net6.0": {
             "targetAlias": "net6.0",
             "projectReferences": {
-              "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj": {
-                "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\DalFacade\\DalFacade.csproj"
+              "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj": {
+                "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\DalFacade\\DalFacade.csproj"
               },
-              "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\Tools.csproj": {
-                "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\Tools.csproj"
+              "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\Tools.csproj": {
+                "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\Tools.csproj"
               }
             }
           }
@@ -342,14 +342,14 @@
         }
       }
     },
-    "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\Tools.csproj": {
+    "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\Tools.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\Tools.csproj",
+        "projectUniqueName": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\Tools.csproj",
         "projectName": "Tools",
-        "projectPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\Tools.csproj",
+        "projectPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\Tools.csproj",
         "packagesPath": "C:\\Users\\p9743\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\p9743\\Downloads\\פרויקט C# מתקדם\\Tools\\obj\\",
+        "outputPath": "C:\\Users\\p9743\\Downloads\\פרוייקט מירה ורחלי\\C-project-MR\\project C#.net\\Tools\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

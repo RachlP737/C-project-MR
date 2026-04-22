@@ -13,7 +13,7 @@ namespace DalXml
 
         public ISale Sale { get; } = new SaleImplementation();
         public IProduct Product { get; } = new ProductImplementation();
-        public ICustomer Custemer { get; } = new CustemerImplementation();
+        public ICustemer Custemer { get; } = new CustemerImplementation();
 
         private DalXml() { }
     }
